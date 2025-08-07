@@ -3,9 +3,12 @@ package br.com.alura.ceep.ui.viewmodel
 import androidx.lifecycle.ViewModel
 import br.com.alura.ceep.model.Note
 import br.com.alura.ceep.repository.NoteRepository
+import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.Flow
+import javax.inject.Inject
 
-class NoteViewModel(
+@HiltViewModel
+class NoteViewModel @Inject constructor(
     private val repository: NoteRepository
 ) : ViewModel() {
 

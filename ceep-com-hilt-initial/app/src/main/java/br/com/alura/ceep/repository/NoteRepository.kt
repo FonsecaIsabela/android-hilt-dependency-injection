@@ -8,8 +8,9 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers.IO
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
-class NoteRepository(
+class NoteRepository @Inject constructor(
     private val dao: NoteDao,
     private val service: NoteService
 ) {
